@@ -1,12 +1,12 @@
 Lista de Ui select disponibles en e proyecto:
-* customUi.selectArea
+* customUiSelectArea
   * on-select-item
   * on-remove
   * multiple
   * required
   * organization
 
-* customUiSelect.asset        
+* customUiSelectAsset        
   * on-select-item
   * on-remove
   * asset
@@ -32,10 +32,16 @@ Lista de Ui select disponibles en e proyecto:
   * disable-default-sorted
   * disable-case-sensitive
   * force-filter
+* customUiSelectBundle       
+  * on-select-item
+  * on-remove
+  * bundle
+  * multiple
+  * required
+  * ui-select-match-class
 * customUiSelectOgtypesList
 * customUiSelect.asset        
 * customUiSelectOrganization
-* customUiSelectBundle       
 * customUiSelectProvision.datastream
 * customUiSelectCertificate  
 * customUiSelectServicegroup
