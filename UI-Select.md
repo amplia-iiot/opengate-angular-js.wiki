@@ -1,10 +1,14 @@
 Lista de Ui select disponibles en e proyecto:
-* customUiSelectArea
-  * on-select-item
-  * on-remove
-  * multiple
-  * required
-  * organization
+## customUiSelectArea
+
+| option | description | value |
+|---|---|---|
+| `on-select-item` | Default text when no selection active | function |
+| `on-remove` | Allows you to clear the current value | function |
+| `multiple ` | Lock a choice in the multi-select selected options | boolean |
+| `required ` | Lock a choice in the multi-select selected options | boolean |
+| `organization ` | Lock a choice in the multi-select selected options | string |
+
 
 * customUiSelectAsset        
   * on-select-item
