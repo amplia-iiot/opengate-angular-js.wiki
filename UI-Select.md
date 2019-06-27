@@ -1,0 +1,57 @@
+Lista de Ui select disponibles en e proyecto:
+* customUi.selectArea
+  * on-select-item
+  * on-remove
+  * multiple
+  * required
+  * organization
+
+* customUiSelect.asset        
+  * on-select-item
+  * on-remove
+  * asset
+  * identifer
+  * multiple
+  * required
+  * ng-required
+  * ng-disabled
+  * disabled
+  * placeholder
+  * label
+  * actions
+  * specificType
+  * ng-model
+  * ui-select-match-class
+  * organization
+  * ui-select-match-fields 
+  * fullInfo
+  * oql
+  * quick-search-fields
+  * exact-search
+  * specific-type-search-fields
+  * disable-default-sorted
+  * disable-case-sensitive
+  * force-filter
+* customUiSelectOgtypesList
+* customUiSelect.asset        
+* customUiSelectOrganization
+* customUiSelectBundle       
+* customUiSelectProvision.datastream
+* customUiSelectCertificate  
+* customUiSelectServicegroup
+* customUiSelectChannel      
+* customUiSelectSubscriber
+* customUiSelectDatastream   
+* customUiSelectSubscription
+* customUiSelectDevice       
+* customUiSelect.ticket
+* customUiSelectDomain       
+* uiSelect.fastyles
+* customUiSelectEntity       
+* uiSelectOgicons
+* customUiSelectFieldssearch 
+* uiSelectResourceType
+* customUiSelectHardware
+
+Tienen propiedades:
+ 
