@@ -2,7 +2,8 @@ Lista de Ui select disponibles en el proyecto:
 
 * [customUiSelectArea](customUiSelectArea)
 
-* [customUiSelectAsset](customUiSelectAsset)      
+* [customUiSelectAsset](customUiSelectAsset) 
+* [customUiSelectBundle](customUiSelectBundle)     
   
 * customUiSelectOgtypesList
 * customUiSelect.asset        
