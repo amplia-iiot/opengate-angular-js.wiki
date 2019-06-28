@@ -1,29 +1,24 @@
 Lista de Ui select disponibles en el proyecto:
 
 * [customUiSelectArea](customUiSelectArea)
-
 * [customUiSelectAsset](customUiSelectAsset) 
 * [customUiSelectBundle](customUiSelectBundle)     
-  
-* customUiSelectOgtypesList
-* customUiSelect.asset        
-* customUiSelectOrganization
-* customUiSelectProvision.datastream
-* customUiSelectCertificate  
-* customUiSelectServicegroup
-* customUiSelectChannel      
-* customUiSelectSubscriber
-* customUiSelectDatastream   
-* customUiSelectSubscription
-* customUiSelectDevice       
-* customUiSelect.ticket
-* customUiSelectDomain       
-* uiSelect.fastyles
-* customUiSelectEntity       
-* uiSelectOgicons
-* customUiSelectFieldssearch 
-* uiSelectResourceType
-* customUiSelectHardware
-
-Tienen propiedades:
- 
+* [customUiSelectOgtypesList](customUiSelectOgtypesList)
+* [customUiSelect.asset        ](customUiSelect.asset        )
+* [customUiSelectOrganization](customUiSelectOrganization)
+* [customUiSelectProvision.datastream](customUiSelectProvision.datastream)
+* [customUiSelectCertificate  ](customUiSelectCertificate  )
+* [customUiSelectServicegroup](customUiSelectServicegroup)
+* [customUiSelectChannel      ](customUiSelectChannel      )
+* [customUiSelectSubscriber](customUiSelectSubscriber)
+* [customUiSelectDatastream   ](customUiSelectDatastream   )
+* [customUiSelectSubscription](customUiSelectSubscription)
+* [customUiSelectDevice       ](customUiSelectDevice       )
+* [customUiSelect.ticket](customUiSelect.ticket)
+* [customUiSelectDomain       ](customUiSelectDomain       )
+* [uiSelect.fastyles](uiSelect.fastyles)
+* [customUiSelectEntity       ](customUiSelectEntity       )
+* [uiSelectOgicons](uiSelectOgicons)
+* [customUiSelectFieldssearch ](customUiSelectFieldssearch )
+* [uiSelectResourceType](uiSelectResourceType)
+* [customUiSelectHardware](customUiSelectHardware)
