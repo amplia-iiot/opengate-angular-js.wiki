@@ -2,39 +2,8 @@ Lista de Ui select disponibles en el proyecto:
 
 * [customUiSelectArea](customUiSelectArea)
 
-* customUiSelectAsset        
-  * on-select-item
-  * on-remove
-  * asset
-  * identifer
-  * multiple
-  * required
-  * ng-required
-  * ng-disabled
-  * disabled
-  * placeholder
-  * label
-  * actions
-  * specificType
-  * ng-model
-  * ui-select-match-class
-  * organization
-  * ui-select-match-fields 
-  * fullInfo
-  * oql
-  * quick-search-fields
-  * exact-search
-  * specific-type-search-fields
-  * disable-default-sorted
-  * disable-case-sensitive
-  * force-filter
-* customUiSelectBundle       
-  * on-select-item
-  * on-remove
-  * bundle
-  * multiple
-  * required
-  * ui-select-match-class
+* [customUiSelectAsset](customUiSelectAsset)      
+  
 * customUiSelectOgtypesList
 * customUiSelect.asset        
 * customUiSelectOrganization
