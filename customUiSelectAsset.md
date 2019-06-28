@@ -18,11 +18,11 @@ The `customUiSelectAsset` directive.
 | `full-info ` |  Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
 | `oql ` | Filtro en formato oql que se quiere pasar al combo. Este parámetro es opcional | string |
 | `quick-search-fields ` | Valor opcional para modificar el filtro rápido por el que se filtar. Este parámetro es opcional | boolean |
-| `exact-search ` | Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
-| `specific-type-search-fields ` | Nombre de la organización de la que se quieren recuperar las areas. Este parámetro es opcional | string |
+| `exact-search ` | Con valor `true` o `false`, cambia los `like` de la búsqueda por `eq`. Este parámetro es opcional | boolean |
+| `specific-type-search-fields ` | Valor opcional para modificar el filtro por el que se busca el campo specificType. Este parámetro es opcional | string |
 | `disable-default-sorted ` | Con valor `true` o `false`, , según se quiera habilitar , según se quiera habilitar caseSensitive, Este parámetro es opcional | boolean |
 | `disable-case-sensitive ` | Con valor `true` o `false`, según se quiera habilitar caseSensitive. Este parámetro es opcional | boolean |
-| `force-filter ` | Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
+| `force-filter ` | Con valor `true` o `false`, sirve para no carga la información por defecto, si no forzarla cuando se escriba algo en el combo. Este parámetro es opcional | boolean |
 | `ui-select-match-class ` | Pendiente. Este parámetro es opcional | string |
 | `ui-select-match-fields ` | Se define un objeto con los valores que se quieren ver. Este parámetro es opcional | string |
 
