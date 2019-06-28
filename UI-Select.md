@@ -1,20 +1,6 @@
-Lista de Ui select disponibles en e proyecto:
-The `customUiSelectArea` directive is the main directive of the module.
+Lista de Ui select disponibles en el proyecto:
 
-### Attributes
-| option | description | value |
-|---|---|---|
-| `multiple ` | Lock a choice in the multi-select selected options | boolean |
-| `required ` | Lock a choice in the multi-select selected options | boolean |
-| `organization ` | Lock a choice in the multi-select selected options | string |
-
-### Events
-
-| event name | description | example |
-|---|---|---|
-| `on-remove` | Occurs when an item was removed | `on-remove="someFunction($item, $model)"` |
-| `on-select-item` | Occurs when an item was selected | `on-select="someFunction($item, $model)"` |
-
+* [customUiSelectArea](customUiSelectArea)
 
 * customUiSelectAsset        
   * on-select-item
