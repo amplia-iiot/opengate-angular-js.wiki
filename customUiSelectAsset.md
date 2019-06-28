@@ -17,14 +17,14 @@ The `customUiSelectAsset` directive.
 | `organization ` | Nombre de la organización de la que se quieren recuperar las areas. Este parámetro es opcional | string |
 | `full-info ` |  Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
 | `oql ` | Filtro en formato oql que se quiere pasar al combo. Este parámetro es opcional | string |
-| `quick-search-fields ` |Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
+| `quick-search-fields ` | Valor opcional para modificar el filtro rápido por el que se filtar. Este parámetro es opcional | boolean |
 | `exact-search ` | Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
 | `specific-type-search-fields ` | Nombre de la organización de la que se quieren recuperar las areas. Este parámetro es opcional | string |
 | `disable-default-sorted ` | Con valor `true` o `false`, , según se quiera habilitar , según se quiera habilitar caseSensitive, Este parámetro es opcional | boolean |
 | `disable-case-sensitive ` | Con valor `true` o `false`, según se quiera habilitar caseSensitive. Este parámetro es opcional | boolean |
 | `force-filter ` | Con valor `true` o `false`, según se quiera traer toda la información dle dispositivo o solo la básica Este parámetro es opcional | boolean |
-| `ui-select-match-class ` | Nombre de la organización de la que se quieren recuperar las areas. Este parámetro es opcional | string |
-| `ui-select-match-fields ` | Nombre de la organización de la que se quieren recuperar las areas. Este parámetro es opcional | string |
+| `ui-select-match-class ` | Pendiente. Este parámetro es opcional | string |
+| `ui-select-match-fields ` | Se define un objeto con los valores que se quieren ver. Este parámetro es opcional | string |
 
 
 ### Eventos
@@ -34,7 +34,9 @@ The `customUiSelectAsset` directive.
 | `on-remove` | Se lanza cuando se elimina un elemento | `on-remove="someFunction($item, $model)"` |
 | `on-select-item` | Se lanza cuando se selecciona un elemento  | `on-select-item="someFunction($item, $model)"` |
 
+#### actions
 
+```
 {
 	actions: [{
 			type: 'create',
@@ -48,3 +50,20 @@ The `customUiSelectAsset` directive.
 		}
 	]
 }
+```
+
+
+#### uiSelectMatchFields
+
+
+
+```
+'uiSelectMatchFields': {
+                                        'extra': {
+                                            'ISSUE_WIWI.LABEL.MSISDN': 'provision.device.communicationModules[*].subscription.mobile.msisdn',
+                                            'ISSUE_WIWI.LABEL.CUPS': 'provision.device.related',
+                                            'ISSUE_WIWI.LABEL.VOICE': 'provision.device.communicationModules[*].subscription.mobile.voice.msisdn'
+                                        }
+                                    }
+```
+
