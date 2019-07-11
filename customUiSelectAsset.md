@@ -67,3 +67,8 @@ The `customUiSelectAsset` directive.
                                     }
 ```
 
+```
+exact-search: true
+
+force-filter:true
+```
